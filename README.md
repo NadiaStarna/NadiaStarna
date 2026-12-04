@@ -10,7 +10,7 @@
 
 <div align="center">
 
-Desarrolladora Full Stack, enfocada en construir aplicaciones web de punta a punta: desde el diseño de la interfaz hasta el deploy. Graduada del bootcamp intensivo de Henry, vengo sumando proyectos propios y con clientes reales.
+Desarrolladora Full Stack, enfocada en construir aplicaciones web de punta a punta: desde el diseño de la interfaz hasta el deploy. Graduada del bootcamp intensivo de Henry, vengo sumando proyectos propios y mi primer proyecto freelance con un cliente real. Busco mi primera experiencia laboral en IT.
 <br/>
 ¡Contactame!
 
@@ -45,12 +45,13 @@ Desarrolladora Full Stack, enfocada en construir aplicaciones web de punta a pun
 <table>
   <tr>
     <td width="280" align="center">
-      <h3>🚗 ADC Detail</h3>
-      <p>Sitio y sistema de turnos para un cliente real.<br>Reserva sin registro y panel de gestión.</p>
+      <h3>💅 AV Salón de Uñas</h3>
+      <p>Sistema de turnos para un cliente real.<br>Agenda inteligente y panel de gestión. (En desarrollo)</p>
     </td>
     <td width="280" align="center">
-      <h3>🧾 Presu</h3>
-      <p>Mini-SaaS para presupuestos profesionales.<br>PDF y envío por WhatsApp. (Próximamente)</p>
+      <h3>💸 TravelGo</h3>
+      <p>Billetera digital multi-moneda.<br>Proyecto final en equipo de 4 personas.</p>
+      <a href="https://travelgo-pink.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Demo-live-brightgreen?style=flat-square" /></a>
     </td>
   </tr>
   <tr>
@@ -72,8 +73,8 @@ Desarrolladora Full Stack, enfocada en construir aplicaciones web de punta a pun
 
 ### ***En qué estoy trabajando ahora***
 
-- 🧾 Desarrollando Presu, mi propia herramienta para que freelancers y pequeños negocios armen y envíen presupuestos profesionales
-- 💼 Buscando nuevos proyectos freelance y una oportunidad para sumarme a un equipo remoto
+- 💅 Desarrollando el sistema de turnos y gestión de AV Salón de Uñas, mi primer proyecto freelance
+- 💼 Buscando mi primera experiencia laboral en IT, en un equipo remoto, y nuevos proyectos freelance
 - 📚 Perfeccionando mi inglés técnico
 
 ---
