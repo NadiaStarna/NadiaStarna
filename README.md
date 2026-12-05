@@ -46,11 +46,11 @@ Desarrolladora Full Stack, enfocada en construir aplicaciones web de punta a pun
   <tr>
     <td width="280" align="center">
       <h3>💅 AV Salón de Uñas</h3>
-      <p>Sistema de turnos para un cliente real.<br>Agenda inteligente y panel de gestión. (En desarrollo)</p>
+      <p>Turnos para un cliente real.<br>Agenda inteligente y panel.<br><i>En desarrollo</i></p>
     </td>
     <td width="280" align="center">
-      <h3>🧠 Plataforma para psicólogos</h3>
-      <p>Agenda con turnos fijos, pagos<br>y reservas online. (En desarrollo)</p>
+      <h3>🧠 Consultorio online</h3>
+      <p>Gestión para psicólogos.<br>Turnos fijos, pagos y reservas.<br><i>En desarrollo</i></p>
     </td>
   </tr>
   <tr>
@@ -80,7 +80,7 @@ Desarrolladora Full Stack, enfocada en construir aplicaciones web de punta a pun
 ### ***En qué estoy trabajando ahora***
 
 - 💅 Desarrollando el sistema de turnos y gestión de AV Salón de Uñas, mi primer proyecto freelance
-- 🧠 Desarrollando una plataforma web para que psicólogos organicen su consultorio: agenda con turnos fijos, pagos y reservas online
+- 🧠 Desarrollando Consultorio online, una plataforma web para que psicólogos organicen su consultorio: agenda con turnos fijos, pagos y reservas online
 - 💼 Buscando mi primera experiencia laboral en IT, en un equipo remoto, y nuevos proyectos freelance
 - 📚 Perfeccionando mi inglés técnico
 
