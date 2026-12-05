@@ -49,9 +49,8 @@ Desarrolladora Full Stack, enfocada en construir aplicaciones web de punta a pun
       <p>Sistema de turnos para un cliente real.<br>Agenda inteligente y panel de gestión. (En desarrollo)</p>
     </td>
     <td width="280" align="center">
-      <h3>💸 TravelGo</h3>
-      <p>Billetera digital multi-moneda.<br>Proyecto final en equipo de 4 personas.</p>
-      <a href="https://travelgo-pink.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Demo-live-brightgreen?style=flat-square" /></a>
+      <h3>🧠 Plataforma para psicólogos</h3>
+      <p>Agenda con turnos fijos, pagos<br>y reservas online. (En desarrollo)</p>
     </td>
   </tr>
   <tr>
@@ -61,6 +60,13 @@ Desarrolladora Full Stack, enfocada en construir aplicaciones web de punta a pun
       <a href="https://patagonix-ecommerce.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Demo-live-brightgreen?style=flat-square" /></a>
     </td>
     <td width="280" align="center">
+      <h3>💸 TravelGo</h3>
+      <p>Billetera digital multi-moneda.<br>Proyecto final en equipo de 4 personas.</p>
+      <a href="https://travelgo-pink.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Demo-live-brightgreen?style=flat-square" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
       <h3>💬 Nexa</h3>
       <p>Chat con personajes de IA.<br>Tema visual propio por personaje.</p>
       <a href="https://nexa-chat-ai.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Demo-live-brightgreen?style=flat-square" /></a>
